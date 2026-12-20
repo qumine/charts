@@ -1,3 +1,7 @@
+DEPRECATED: Please use [qumine/server](https://github.com/qumine/server), [qumine/server](https://github.com/qumine/operator) and [qumine/server](https://github.com/qumine/gateway) instead
+---
+
+
 # QuMine / Charts
 
 [![](https://github.com/qumine/charts/workflows/Release%20Charts/badge.svg?branch=master)](https://github.com/qumine/charts/actions)
